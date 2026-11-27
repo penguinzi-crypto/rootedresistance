@@ -35,8 +35,8 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 3. Interactive cursor spotlight glow on dark green cards (Vision & Contact info)
-  document.querySelectorAll(".vision-card, .contact-info-card").forEach((card) => {
+  // 3. Interactive cursor spotlight glow on dark green cards (Vision, Pillar detail & Contact info)
+  document.querySelectorAll(".vision-card, .contact-info-card, .pillar-detail-card").forEach((card) => {
     card.addEventListener("mousemove", (e) => {
       const rect = card.getBoundingClientRect();
       card.style.setProperty("--spot-x", `${e.clientX - rect.left}px`);
@@ -60,10 +60,95 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 5. Scroll-triggered staggered reveals on About & Contact pages
+  // 5. Mission Pillar interactive click-to-appear details
+  const pillarData = {
+    protection: {
+      title: "Protection",
+      text: "Protect forests, wildlife, and natural habitats from destruction caused by deforestation and irresponsible mining.",
+    },
+    "global-warming": {
+      title: "Global Warming",
+      text: "Raise awareness about how deforestation contributes to climate change and why protecting forests helps reduce its impacts.",
+    },
+    restoration: {
+      title: "Restoration",
+      text: "Restore damaged ecosystems through tree planting, reforestation, habitat rehabilitation, and environmental conservation.",
+    },
+  };
+
+  const pillarButtons = document.querySelectorAll(".pillar-pill[data-pillar]");
+  const detailPanel = document.getElementById("pillarDetailPanel");
+  const detailCard = detailPanel ? detailPanel.querySelector(".pillar-detail-card") : null;
+  const detailIcon = document.getElementById("pillarDetailIcon");
+  const detailTitle = document.getElementById("pillarDetailTitle");
+  const detailText = document.getElementById("pillarDetailText");
+  const detailClose = document.getElementById("pillarDetailClose");
+  let activePillarKey = null;
+
+  const closePillarDetail = () => {
+    if (!detailPanel) return;
+    activePillarKey = null;
+    pillarButtons.forEach((btn) => {
+      btn.classList.remove("is-active");
+      btn.setAttribute("aria-expanded", "false");
+    });
+    detailPanel.classList.remove("is-open");
+    detailPanel.setAttribute("aria-hidden", "true");
+  };
+
+  if (pillarButtons.length && detailPanel && detailTitle && detailText && detailIcon) {
+    pillarButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const key = btn.dataset.pillar;
+        const info = pillarData[key];
+        if (!info) return;
+
+        // Clicking the already active pill toggles it closed
+        if (activePillarKey === key) {
+          closePillarDetail();
+          return;
+        }
+
+        const wasOpen = Boolean(activePillarKey);
+        activePillarKey = key;
+
+        pillarButtons.forEach((b) => {
+          const isCurrent = b === btn;
+          b.classList.toggle("is-active", isCurrent);
+          b.setAttribute("aria-expanded", String(isCurrent));
+        });
+
+        detailTitle.textContent = info.title;
+        detailText.textContent = info.text;
+        const svg = btn.querySelector("svg");
+        detailIcon.innerHTML = svg ? svg.outerHTML : "";
+
+        if (detailCard && wasOpen) {
+          detailCard.classList.remove("is-switching");
+          void detailCard.offsetWidth;
+          detailCard.classList.add("is-switching");
+        }
+
+        detailPanel.setAttribute("aria-hidden", "false");
+        detailPanel.classList.add("is-open");
+      });
+    });
+
+    if (detailClose) {
+      detailClose.addEventListener("click", closePillarDetail);
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && activePillarKey) {
+        closePillarDetail();
+      }
+    });
+  }
+
+  // 6. Scroll-triggered staggered reveals on About & Contact pages
   if (!prefersReducedMotion && "IntersectionObserver" in window) {
     const revealTargets = document.querySelectorAll(
-      ".framed-photo, .mission-copy, .pillar-pill, .vision-card, .purpose-header, .awareness-copy, .section-mining .bullet-heading, .section-mining .body-serif-xl, .deforestation-text-wrap, .future-text-wrap, .goals-letters span, .goal-card, .contact-header-block, .contact-info-card, .social-card, .contact-form-card"
+      ".framed-photo, .mission-copy, .pillar-pill, .vision-card, .purpose-header, .awareness-copy, .section-mining .bullet-heading, .section-mining .body-serif-xl, .deforestation-text-wrap, .future-text-wrap, .goals-letters span, .goal-card, .videos-header, .video-card, .contact-header-block, .contact-info-card, .social-card, .contact-form-card"
     );
 
     revealTargets.forEach((el) => {

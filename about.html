@@ -64,24 +64,36 @@
           <span class="divider-line"></span>
         </div>
 
-        <!-- 3 Pillars Pill Row -->
-        <div class="mission-pillars">
-          <div class="pillar-pill">
+        <!-- 3 Pillars Pill Row (interactive click-to-reveal details) -->
+        <div class="mission-pillars" role="group" aria-label="Mission focus pillars">
+          <button
+            type="button"
+            class="pillar-pill"
+            data-pillar="protection"
+            aria-expanded="false"
+            aria-controls="pillarDetailPanel"
+          >
             <!-- Globe with leaves icon -->
             <svg class="pillar-icon" viewBox="0 0 80 72" fill="none" aria-hidden="true">
               <circle cx="44" cy="37" r="24" stroke="currentColor" stroke-width="2.5" />
               <path d="M 41,14 C 46,18 52,18 54,23 C 56,28 48,30 48,36 C 48,41 58,41 61,47 C 63,51 59,56 54,58" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
               <path d="M 27,48 C 31,45 36,47 38,52 C 39,55 37,58 35,60" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" />
               <!-- Leaves sprouting on upper left -->
-              <path d="M 24,33 C 16,25 18,12 28,9 C 32,17 31,27 24,33 Z" fill="#D4CEC4" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" />
-              <path d="M 22,36 C 12,35 6,29 5,21 C 14,22 20,27 22,36 Z" fill="#D4CEC4" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" />
+              <path class="pillar-svg-bg" d="M 24,33 C 16,25 18,12 28,9 C 32,17 31,27 24,33 Z" fill="var(--pill-bg, #D4CEC4)" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" />
+              <path class="pillar-svg-bg" d="M 22,36 C 12,35 6,29 5,21 C 14,22 20,27 22,36 Z" fill="var(--pill-bg, #D4CEC4)" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" />
               <path d="M 24,33 L 24,18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
               <path d="M 21,35 L 12,27" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
             </svg>
             <span class="pillar-label">Protection</span>
-          </div>
+          </button>
 
-          <div class="pillar-pill">
+          <button
+            type="button"
+            class="pillar-pill"
+            data-pillar="global-warming"
+            aria-expanded="false"
+            aria-controls="pillarDetailPanel"
+          >
             <!-- Half Earth + Thermometer icon -->
             <svg class="pillar-icon" viewBox="0 0 80 72" fill="none" aria-hidden="true">
               <!-- Globe left half -->
@@ -90,8 +102,8 @@
               <path d="M 22,48 C 28,46 35,48 37,53" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" />
               <path d="M 29,18 C 33,21 37,20 40,22" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" />
               <!-- Thermometer -->
-              <rect x="46" y="10" width="12" height="36" rx="6" fill="#D4CEC4" stroke="currentColor" stroke-width="2.6" />
-              <circle cx="52" cy="53" r="10.5" fill="#D4CEC4" stroke="currentColor" stroke-width="2.6" />
+              <rect class="pillar-svg-bg" x="46" y="10" width="12" height="36" rx="6" fill="var(--pill-bg, #D4CEC4)" stroke="currentColor" stroke-width="2.6" />
+              <circle class="pillar-svg-bg" cx="52" cy="53" r="10.5" fill="var(--pill-bg, #D4CEC4)" stroke="currentColor" stroke-width="2.6" />
               <rect x="49.5" y="21" width="5" height="27" rx="2.5" fill="currentColor" />
               <circle cx="52" cy="53" r="6" fill="currentColor" />
               <!-- Scale ticks -->
@@ -102,9 +114,15 @@
               <line x1="62" y1="40" x2="68" y2="40" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
             </svg>
             <span class="pillar-label">Global<br />Warming</span>
-          </div>
+          </button>
 
-          <div class="pillar-pill">
+          <button
+            type="button"
+            class="pillar-pill"
+            data-pillar="restoration"
+            aria-expanded="false"
+            aria-controls="pillarDetailPanel"
+          >
             <!-- Symmetrical sprouting plant icon -->
             <svg class="pillar-icon pillar-icon-sprout" viewBox="0 0 72 72" fill="none" aria-hidden="true">
               <!-- Left leaf -->
@@ -115,6 +133,22 @@
               <path d="M 36,61 L 36,36" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" opacity="0.78" />
             </svg>
             <span class="pillar-label">Restoration</span>
+          </button>
+        </div>
+
+        <!-- Expandable Pillar Description Panel (opens when a pillar icon is pressed) -->
+        <div id="pillarDetailPanel" class="pillar-detail-wrap" aria-live="polite" aria-hidden="true">
+          <div class="pillar-detail-inner">
+            <div class="pillar-detail-card">
+              <div class="pillar-detail-icon" id="pillarDetailIcon" aria-hidden="true"></div>
+              <div class="pillar-detail-copy">
+                <h2 class="pillar-detail-title" id="pillarDetailTitle"></h2>
+                <p class="pillar-detail-text" id="pillarDetailText"></p>
+              </div>
+              <button type="button" class="pillar-detail-close" id="pillarDetailClose" aria-label="Close description">
+                &times;
+              </button>
+            </div>
           </div>
         </div>
       </div>
@@ -457,6 +491,87 @@
               </article>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: FEATURED EDUCATIONAL VIDEOS -->
+    <section id="videos" class="about-section section-videos">
+      <div class="container">
+        <div class="videos-header">
+          <h2 class="display-serif-title">WATCH &amp; LEARN</h2>
+          <p class="body-serif videos-intro">
+            Discover how deforestation and coal mining impact our planet's forests, climate, and ecosystems.
+          </p>
+        </div>
+
+        <div class="dots-divider dots-divider-left" aria-hidden="true">
+          <div class="dot-group">
+            <span class="dot" style="--dot-color:#006838;"></span>
+            <span class="dot" style="--dot-color:#4BAD42;"></span>
+            <span class="dot" style="--dot-color:#76C06F;"></span>
+          </div>
+          <span class="divider-line"></span>
+        </div>
+
+        <div class="videos-grid">
+          <!-- Video 1: Deforestation -->
+          <article class="video-card">
+            <div class="video-frame-wrap">
+              <iframe
+                src="https://www.youtube.com/embed/Ic-J6hcSKa8?rel=0"
+                title="Deforestation — Climate 101 | National Geographic"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="video-meta">
+              <div class="video-title-row">
+                <span class="video-tag">Video 01</span>
+                <a
+                  href="https://www.youtube.com/watch?v=Ic-J6hcSKa8"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="video-ext-link"
+                >
+                  Watch on YouTube &nearr;
+                </a>
+              </div>
+              <h3 class="video-title">Deforestation</h3>
+              <p class="video-caption">Climate 101: Deforestation &mdash; National Geographic</p>
+            </div>
+          </article>
+
+          <!-- Video 2: Coal Mining's Environmental Impact -->
+          <article class="video-card">
+            <div class="video-frame-wrap">
+              <iframe
+                src="https://www.youtube.com/embed/ynN39sfqT8w?rel=0"
+                title="Coal Mining's Environmental Impact | National Geographic"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="video-meta">
+              <div class="video-title-row">
+                <span class="video-tag">Video 02</span>
+                <a
+                  href="https://www.youtube.com/watch?v=ynN39sfqT8w"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="video-ext-link"
+                >
+                  Watch on YouTube &nearr;
+                </a>
+              </div>
+              <h3 class="video-title">Coal Mining's Environmental Impact</h3>
+              <p class="video-caption">From The Ashes &mdash; National Geographic</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
