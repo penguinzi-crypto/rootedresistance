@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About us — Rooted resistance</title>
+  <link rel="icon" type="image/png" href="assets/icons/website-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:wght@600;700;800&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-about">
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <a href="index.html" class="brand" aria-label="Rooted resistance Home">
+      <img src="assets/icons/website-logo.png" alt="Rooted resistance shield emblem" class="brand-logo" />
+      <span class="brand-name">Rooted resistance</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link active" aria-current="page">About us</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main class="about-main">
+    <!-- SECTION 1: MISSION (matches Reference/2.png) -->
+    <section id="mission" class="about-section section-mission">
+      <div class="container">
+        <div class="mission-top-grid">
+          <div class="collage-mission">
+            <figure class="framed-photo collage-mission-main">
+              <img src="images/mission-main.jpg" alt="Aerial view of red-earth mining erosion surrounded by green forest" />
+            </figure>
+            <figure class="framed-photo collage-mission-top">
+              <img src="images/mission-top.jpg" alt="Open-pit mining excavation beneath forested mountain range" />
+            </figure>
+            <figure class="framed-photo collage-mission-bottom">
+              <img src="images/mission-bottom.jpg" alt="Cleared logging strip cutting through dense forest" />
+            </figure>
+          </div>
+
+          <div class="mission-copy">
+            <h1 class="display-serif-title">MISSION</h1>
+            <p class="body-serif justified">
+              To encourage people to understand the serious impact of mining and deforestation on our environment. Our campaign aims to promote responsible use of natural resources, protect forests and wildlife, and inspire communities to become more aware of their actions. We want to remind everyone that protecting nature is a shared responsibility because the environment we destroy today will affect the lives of future generations.
+            </p>
+          </div>
+        </div>
+
+        <!-- 3 green dots + horizontal divider -->
+        <div class="dots-divider dots-divider-left" aria-hidden="true">
+          <div class="dot-group">
+            <span class="dot" style="--dot-color:#006838;"></span>
+            <span class="dot" style="--dot-color:#4BAD42;"></span>
+            <span class="dot" style="--dot-color:#76C06F;"></span>
+          </div>
+          <span class="divider-line"></span>
+        </div>
+
+        <!-- 3 Pillars Pill Row -->
+        <div class="mission-pillars">
+          <div class="pillar-pill">
+            <!-- Globe with leaves icon -->
+            <svg class="pillar-icon" viewBox="0 0 80 72" fill="none" aria-hidden="true">
+              <circle cx="44" cy="37" r="24" stroke="currentColor" stroke-width="2.5" />
+              <path d="M 41,14 C 46,18 52,18 54,23 C 56,28 48,30 48,36 C 48,41 58,41 61,47 C 63,51 59,56 54,58" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M 27,48 C 31,45 36,47 38,52 C 39,55 37,58 35,60" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" />
+              <!-- Leaves sprouting on upper left -->
+              <path d="M 24,33 C 16,25 18,12 28,9 C 32,17 31,27 24,33 Z" fill="#D4CEC4" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" />
+              <path d="M 22,36 C 12,35 6,29 5,21 C 14,22 20,27 22,36 Z" fill="#D4CEC4" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" />
+              <path d="M 24,33 L 24,18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              <path d="M 21,35 L 12,27" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+            <span class="pillar-label">Protection</span>
+          </div>
+
+          <div class="pillar-pill">
+            <!-- Half Earth + Thermometer icon -->
+            <svg class="pillar-icon" viewBox="0 0 80 72" fill="none" aria-hidden="true">
+              <!-- Globe left half -->
+              <path d="M 42,14 A 24,24 0 1 0 42,60" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
+              <path d="M 23,26 C 28,26 32,29 31,34 C 30,37 24,37 20,38" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" />
+              <path d="M 22,48 C 28,46 35,48 37,53" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" />
+              <path d="M 29,18 C 33,21 37,20 40,22" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" />
+              <!-- Thermometer -->
+              <rect x="46" y="10" width="12" height="36" rx="6" fill="#D4CEC4" stroke="currentColor" stroke-width="2.6" />
+              <circle cx="52" cy="53" r="10.5" fill="#D4CEC4" stroke="currentColor" stroke-width="2.6" />
+              <rect x="49.5" y="21" width="5" height="27" rx="2.5" fill="currentColor" />
+              <circle cx="52" cy="53" r="6" fill="currentColor" />
+              <!-- Scale ticks -->
+              <line x1="62" y1="16" x2="68" y2="16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+              <line x1="62" y1="22" x2="67" y2="22" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+              <line x1="62" y1="28" x2="68" y2="28" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+              <line x1="62" y1="34" x2="67" y2="34" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+              <line x1="62" y1="40" x2="68" y2="40" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+            </svg>
+            <span class="pillar-label">Global<br />Warming</span>
+          </div>
+
+          <div class="pillar-pill">
+            <!-- Symmetrical sprouting plant icon -->
+            <svg class="pillar-icon pillar-icon-sprout" viewBox="0 0 72 72" fill="none" aria-hidden="true">
+              <!-- Left leaf -->
+              <path d="M 35,44 C 21,44 10,34 9,20 C 23,19 34,28 35,44 Z" fill="currentColor" opacity="0.72" />
+              <!-- Right leaf -->
+              <path d="M 37,37 C 37,20 49,9 64,9 C 64,25 53,36 37,37 Z" fill="currentColor" opacity="0.72" />
+              <!-- Center stem -->
+              <path d="M 36,61 L 36,36" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" opacity="0.78" />
+            </svg>
+            <span class="pillar-label">Restoration</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: VISION (matches Reference/3.png) -->
+    <section id="vision" class="about-section section-vision">
+      <div class="container">
+        <div class="vision-card">
+          <h2 class="display-serif-title display-serif-title-light">VISION</h2>
+          <p class="vision-text justified">
+            Create a greener, healthier, and to sustain the future of forests, being responsible for our natural resources and reduction of mining in nature. We envision a safe nature, safe nature means a safe world instead of being irresponsible of using natural resources. In addition, the safety of different species especially the ones nearly extinction is cared for, communities, nature, and environment is much more needed than current technology advancement that destroys the life of Earth.
+          </p>
+        </div>
+
+        <figure class="framed-photo panoramic-strip vision-strip">
+          <img src="images/vision-forest.jpg" alt="Panoramic view of standing forest canopy along a cleared green landscape" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- SECTION 3: PURPOSE & RAISING AWARENESS (matches Reference/4.png) -->
+    <section id="purpose" class="about-section section-purpose">
+      <div class="container">
+        <div class="purpose-header">
+          <h2 class="display-serif-title">PURPOSE</h2>
+
+          <nav class="purpose-stepper" aria-label="Jump to purpose topics">
+            <a href="#raising-awareness" class="stepper-node" data-label="Raising Awareness" title="Raising Awareness">
+              <!-- Raised Fist icon -->
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <!-- Action rays -->
+                <line x1="24" y1="6" x2="24" y2="11" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+                <line x1="14" y1="9" x2="17" y2="13" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+                <line x1="34" y1="9" x2="31" y2="13" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+                <line x1="9" y1="17" x2="13" y2="19" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+                <line x1="39" y1="17" x2="35" y2="19" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+                <!-- Fist silhouette -->
+                <path d="M 18,40 L 18,32 C 15.5,31 14,28.5 14,25.5 L 14,21 C 14,19.3 15.3,18 17,18 C 17.5,18 18,18.2 18.4,18.5 L 18.4,17.5 C 18.4,16.1 19.5,15 21,15 C 21.8,15 22.5,15.4 23,16 C 23.5,15.4 24.2,15 25,15 C 26.3,15 27.3,15.9 27.5,17 C 28,16.7 28.5,16.5 29.2,16.5 C 30.8,16.5 32,17.7 32,19.3 L 32,26 C 32,29 30.5,31.2 28.5,32.5 L 28.5,40 Z" fill="currentColor" />
+                <path d="M 18.5,24.5 L 25.5,24.5 C 27,24.5 28,25.5 28,26.8" stroke="#8FBE8B" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </a>
+
+            <span class="stepper-dash" aria-hidden="true"></span>
+
+            <a href="#effects-of-mining" class="stepper-node" data-label="Effects of Mining" title="The Effects of Mining">
+              <!-- Crossed shovel & pickaxe icon -->
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <!-- Shovel handle & blade (top-left to bottom-right) -->
+                <line x1="15" y1="15" x2="35" y2="35" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                <path d="M 10,13 C 10,9.5 14,9.5 17,12.5 L 20,15.5 L 15.5,20 L 12.5,17 C 10.5,15 10,14 10,13 Z" fill="currentColor" />
+                <path d="M 33,38 L 38,33 L 39.5,34.5 L 34.5,39.5 Z" fill="currentColor" />
+                <!-- Pickaxe handle & curved head (bottom-left to top-right) -->
+                <line x1="13" y1="36" x2="33" y2="16" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                <path d="M 24,11 C 29,11.5 34.5,15.5 37,22 C 34,19.5 30,17 25.5,16.5 Z" fill="currentColor" />
+                <rect x="29.5" y="13" width="5" height="5" transform="rotate(45 32 15.5)" fill="currentColor" />
+              </svg>
+            </a>
+
+            <span class="stepper-dash" aria-hidden="true"></span>
+
+            <a href="#effects-of-deforestation" class="stepper-node" data-label="Effects of Deforestation" title="The Effects of Deforestation">
+              <!-- Axe in tree stump icon -->
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <!-- Tree stump -->
+                <path d="M 14,38 C 16,35 17,30 17,24 L 31,24 C 31,30 32,35 34,38 L 28,38 L 26,35 L 22,38 Z" fill="currentColor" />
+                <ellipse cx="24" cy="24" rx="7" ry="2.2" fill="#8FBE8B" stroke="currentColor" stroke-width="1.8" />
+                <!-- Axe handle & blade wedged into stump -->
+                <line x1="25" y1="22" x2="36" y2="11" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" />
+                <path d="M 23,11 C 20,13 19.5,17.5 22,22 L 29,19 L 25,12 Z" fill="currentColor" />
+              </svg>
+            </a>
+
+            <span class="stepper-dash" aria-hidden="true"></span>
+
+            <a href="#protecting-our-future" class="stepper-node" data-label="Protecting Our Future" title="Protecting Our Future">
+              <!-- Hand supporting sustainable gear + leaf icon -->
+              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <!-- Gear ring -->
+                <circle cx="25" cy="20" r="8.5" stroke="currentColor" stroke-width="2.2" />
+                <circle cx="25" cy="20" r="11.5" stroke="currentColor" stroke-width="2.4" stroke-dasharray="3.5 3.7" />
+                <!-- Small sprouting leaf inside gear -->
+                <path d="M 25,25 L 25,18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                <path d="M 25,21 C 21,21 19,18 20,15 C 23,15 25,17 25,21 Z" fill="currentColor" />
+                <path d="M 25,19 C 25,15.5 27.5,13.5 30,14 C 30,17 28,19 25,19 Z" fill="currentColor" />
+                <!-- Cupped hand below -->
+                <path d="M 11,35 L 18,35 L 26,37.5 C 29.5,38.5 34,36 38,32.5 C 38.8,31.8 38.2,30.2 36.8,30.6 L 28.5,33.5 L 22,32.5" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M 11,31 L 17.5,31 C 20,31 22,32.5 22,32.5" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" />
+              </svg>
+            </a>
+          </nav>
+        </div>
+
+        <div id="raising-awareness" class="awareness-grid">
+          <div class="collage-awareness">
+            <figure class="framed-photo collage-awareness-tall">
+              <img src="images/purpose-protest.jpg" alt="Environmental advocates holding handmade protest signs" />
+            </figure>
+            <figure class="framed-photo collage-awareness-poster">
+              <img src="images/purpose-poster.png" alt="Stop Deforestation eco-advocacy poster with two white saws forming a tree" />
+            </figure>
+            <figure class="framed-photo collage-awareness-sign">
+              <img src="images/purpose-sign.jpg" alt="Activist in forest holding sign saying Stop Cutting Trees In Our Forest" />
+            </figure>
+          </div>
+
+          <div class="awareness-copy">
+            <h3 class="bullet-heading"><span class="bullet-dot">•</span> Raising Awareness</h3>
+            <p class="body-serif body-serif-lg justified">
+              We created this advocacy to raise awareness about <strong>the effects of mining and deforestation</strong> on our environment and lives. We want to educate people that nature is not unlimited, and its destruction affects us all.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: THE EFFECTS OF MINING (matches Reference/5.png) -->
+    <section id="effects-of-mining" class="about-section section-mining">
+      <div class="container">
+        <h3 class="bullet-heading"><span class="bullet-dot">•</span> The Effects of Mining</h3>
+
+        <figure class="framed-photo panoramic-strip mining-strip">
+          <img src="images/mining-pit.jpg" alt="Massive terraced open-pit mine carved into earth" />
+        </figure>
+
+        <p class="body-serif body-serif-xl justified">
+          Mining destroys land, causes soil erosion and water pollution, and damages animal habitats. Toxic chemicals can contaminate rivers and farmlands, affecting wildlife and human health.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 5: THE EFFECTS OF DEFORESTATION (matches Reference/6.png) -->
+    <section id="effects-of-deforestation" class="about-section section-deforestation">
+      <div class="container">
+        <div class="deforestation-grid">
+          <div class="deforestation-copy">
+            <div class="deforestation-text-wrap">
+              <h3 class="bullet-heading"><span class="bullet-dot">•</span> The Effects of Deforestation</h3>
+              <p class="body-serif body-serif-xl justified">
+                Deforestation worsens climate change by reducing the number of trees that absorb carbon dioxide. It also destroys animal ecosystems, threatens endangered species, and contributes to floods, stronger typhoons, and extreme heat.
+              </p>
+            </div>
+
+            <!-- 4 green gradient dots + line -->
+            <div class="dots-divider dots-divider-left dots-divider-deforest" aria-hidden="true">
+              <div class="dot-group">
+                <span class="dot" style="--dot-color:#006838;"></span>
+                <span class="dot" style="--dot-color:#1D8A57;"></span>
+                <span class="dot" style="--dot-color:#32AA71;"></span>
+                <span class="dot" style="--dot-color:#5BCC96;"></span>
+              </div>
+              <span class="divider-line"></span>
+            </div>
+          </div>
+
+          <div class="deforestation-photos">
+            <figure class="framed-photo deforest-photo-top">
+              <img src="images/deforestation-logs.jpg" alt="Aerial view of harvested timber logs stacked on cleared earth" />
+            </figure>
+            <figure class="framed-photo deforest-photo-bottom">
+              <img src="images/deforestation-split.jpg" alt="Aerial contrast between cleared deforested terrain and dense rainforest" />
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: PROTECTING OUR FUTURE (matches Reference/7.png) -->
+    <section id="protecting-our-future" class="about-section section-future">
+      <div class="container">
+        <div class="future-grid">
+          <div class="collage-future">
+            <figure class="framed-photo collage-future-tall">
+              <img src="images/future-farmer.jpg" alt="Filipino steward tending lush green plants outdoors" />
+            </figure>
+            <figure class="framed-photo collage-future-top">
+              <img src="images/future-hands.jpg" alt="Hands gently cradling a young green sapling in dark soil" />
+            </figure>
+            <figure class="framed-photo collage-future-bottom">
+              <img src="images/future-workers.jpg" alt="Conservation workers examining saplings along a forest stream" />
+            </figure>
+          </div>
+
+          <div class="future-copy">
+            <div class="future-text-wrap">
+              <h3 class="bullet-heading bullet-heading-centered"><span class="bullet-dot">•</span> Protecting Our Future</h3>
+              <p class="body-serif body-serif-xl justified">
+                Forests provide clean air, water, food, and shelter for countless species. We want to protect natural ecosystems, preserve wildlife, and ensure a clean and healthy environment for future generations.
+              </p>
+            </div>
+
+            <!-- Line on left + 4 reverse gradient green dots on right -->
+            <div class="dots-divider dots-divider-right" aria-hidden="true">
+              <span class="divider-line"></span>
+              <div class="dot-group">
+                <span class="dot" style="--dot-color:#5BCC96;"></span>
+                <span class="dot" style="--dot-color:#32AA71;"></span>
+                <span class="dot" style="--dot-color:#1D8A57;"></span>
+                <span class="dot" style="--dot-color:#006838;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: GOALS (matches Reference/8.png) -->
+    <section id="goals" class="about-section section-goals">
+      <div class="container goals-container">
+        <div class="goals-layout">
+          <!-- Vertical GOALS sidebar -->
+          <div class="goals-sidebar" aria-label="Goals">
+            <div class="goals-letters" aria-hidden="true">
+              <span style="color:#2A3E22;">G</span>
+              <span style="color:#2E4A26;">O</span>
+              <span style="color:#4C7E44;">A</span>
+              <span style="color:#6FAA5E;">L</span>
+              <span style="color:#92CE7E;">S</span>
+            </div>
+            <h2 class="sr-only">Goals</h2>
+            <span class="goals-vertical-bar" aria-hidden="true"></span>
+          </div>
+
+          <!-- Horizontal connector bar & 5 cards -->
+          <div class="goals-cards-area">
+            <span class="goals-connector-line" aria-hidden="true"></span>
+
+            <div class="goals-grid">
+              <!-- Goal Card 1 -->
+              <article class="goal-card">
+                <div class="goal-photo-wrap">
+                  <img src="images/goal-educate.jpg" alt="Filipino students smiling while planting a tree sapling" />
+                </div>
+                <div class="goal-badge" aria-hidden="true">
+                  <!-- Open book with sprouting plant -->
+                  <svg viewBox="0 0 36 36" fill="none">
+                    <path d="M 18,24 C 14,22 10,22 7,23.5 L 7,27.5 C 10,26 14,26 18,28 C 22,26 26,26 29,27.5 L 29,23.5 C 26,22 22,22 18,24 Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                    <line x1="18" y1="24" x2="18" y2="28" stroke="currentColor" stroke-width="2" />
+                    <path d="M 18,22 L 18,13" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    <path d="M 18,17 C 13.5,17 11.5,14 12,10.5 C 15.5,10.5 18,13 18,17 Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
+                    <path d="M 18,15 C 18,11.5 20.5,9 24,9 C 24,12.5 21.5,15 18,15 Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <div class="goal-body">
+                  <h3 class="goal-title">Educate and Inform</h3>
+                  <p class="goal-text">Provide information about mining and deforestation issues in the Philippines.</p>
+                </div>
+              </article>
+
+              <!-- Goal Card 2 -->
+              <article class="goal-card">
+                <div class="goal-photo-wrap">
+                  <img src="images/goal-awareness.jpg" alt="Students holding handmade environmental advocacy posters" />
+                </div>
+                <div class="goal-badge" aria-hidden="true">
+                  <!-- Community / Awareness group with fist -->
+                  <svg viewBox="0 0 36 36" fill="none">
+                    <!-- Raised fist top center -->
+                    <rect x="14.5" y="9" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.8" />
+                    <line x1="18" y1="16" x2="18" y2="20" stroke="currentColor" stroke-width="2" />
+                    <!-- People around -->
+                    <circle cx="10.5" cy="21" r="2.2" stroke="currentColor" stroke-width="1.7" />
+                    <path d="M 7,28 C 7,25.8 8.5,24.5 10.5,24.5 C 12.5,24.5 14,25.8 14,28" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                    <circle cx="25.5" cy="21" r="2.2" stroke="currentColor" stroke-width="1.7" />
+                    <path d="M 22,28 C 22,25.8 23.5,24.5 25.5,24.5 C 27.5,24.5 29,25.8 29,28" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                    <circle cx="18" cy="23" r="2.2" stroke="currentColor" stroke-width="1.7" />
+                    <path d="M 14.5,29.5 C 14.5,27.3 16,26 18,26 C 20,26 21.5,27.3 21.5,29.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <div class="goal-body">
+                  <h3 class="goal-title">Raise Awareness</h3>
+                  <p class="goal-text">Highlight the harmful effects of mining and deforestation on forests, wildlife, and endangered species.</p>
+                </div>
+              </article>
+
+              <!-- Goal Card 3 -->
+              <article class="goal-card">
+                <div class="goal-photo-wrap">
+                  <img src="images/goal-ecosystems.jpg" alt="Circle of hands holding soil and green seedlings together" />
+                </div>
+                <div class="goal-badge" aria-hidden="true">
+                  <!-- Shield with leaf inside -->
+                  <svg viewBox="0 0 36 36" fill="none">
+                    <path d="M 18,7 L 28,11 L 28,18.5 C 28,24 23.5,27.8 18,30 C 12.5,27.8 8,24 8,18.5 L 8,11 Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" />
+                    <path d="M 14,22.5 C 14,16 17.5,12.5 23,12.5 C 23,18 20,22 14,22.5 Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
+                    <path d="M 13.5,23.5 L 19.5,17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <div class="goal-body">
+                  <h3 class="goal-title">Protect Ecosystems</h3>
+                  <p class="goal-text">Prevent the destruction of natural resources and habitats of endangered species.</p>
+                </div>
+              </article>
+
+              <!-- Goal Card 4 -->
+              <article class="goal-card">
+                <div class="goal-photo-wrap">
+                  <img src="images/goal-conservation.jpg" alt="Forestry conservation volunteers gathered in woodland" />
+                </div>
+                <div class="goal-badge" aria-hidden="true">
+                  <!-- Megaphone icon -->
+                  <svg viewBox="0 0 36 36" fill="none">
+                    <path d="M 9,19 L 15,17 L 25,10 L 29,22 L 16,22 L 11,23.5 Z" fill="currentColor" />
+                    <path d="M 13.5,22.5 L 15.5,28 L 19,27 L 17,22" fill="currentColor" />
+                    <path d="M 28,12 L 31,10.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    <path d="M 29.5,16 L 32.5,16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <div class="goal-body">
+                  <h3 class="goal-title">Promote Conservation</h3>
+                  <p class="goal-text">Encourage responsible mining practices, forest conservation, and reforestation.</p>
+                </div>
+              </article>
+
+              <!-- Goal Card 5 -->
+              <article class="goal-card">
+                <div class="goal-photo-wrap">
+                  <img src="images/goal-community.jpg" alt="Community volunteers planting saplings together in sunlight" />
+                </div>
+                <div class="goal-badge" aria-hidden="true">
+                  <!-- Community people with upward growth arrows -->
+                  <svg viewBox="0 0 36 36" fill="none">
+                    <!-- Upward arrows -->
+                    <path d="M 18,14 L 18,8 M 15.5,10.5 L 18,8 L 20.5,10.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M 11,16 L 11,11 M 9,13 L 11,11 L 13,13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M 25,16 L 25,11 M 23,13 L 25,11 L 27,13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                    <!-- 3 People silhouettes -->
+                    <circle cx="18" cy="19.5" r="2.5" stroke="currentColor" stroke-width="1.8" />
+                    <path d="M 13.5,28 C 13.5,25.2 15.5,23.5 18,23.5 C 20.5,23.5 22.5,25.2 22.5,28" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                    <circle cx="10.5" cy="21" r="2.1" stroke="currentColor" stroke-width="1.7" />
+                    <path d="M 7,28 C 7,25.8 8.5,24.5 10.5,24.5 C 11.7,24.5 12.7,25 13.3,25.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                    <circle cx="25.5" cy="21" r="2.1" stroke="currentColor" stroke-width="1.7" />
+                    <path d="M 22.7,25.8 C 23.3,25 24.3,24.5 25.5,24.5 C 27.5,24.5 29,25.8 29,28" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <div class="goal-body">
+                  <h3 class="goal-title">Encourage Community Participation</h3>
+                  <p class="goal-text">Inspire communities to actively protect nature and support a sustainable future.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer (identical across all pages) -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-tagline">
+        <p>Resist Destruction,<br />Restore nature</p>
+      </div>
+
+      <div class="footer-contact">
+        <div class="footer-group">
+          <h2 class="footer-heading">Contact Us:</h2>
+          <p class="footer-line"><a href="tel:09394133195">09394133195</a></p>
+          <p class="footer-line">
+            <a href="mailto:Rootedresistancecrew2026@gmail.com">Rootedresistancecrew2026@gmail.com</a>
+          </p>
+        </div>
+
+        <div class="footer-group">
+          <h2 class="footer-heading">Contact Person:</h2>
+          <p class="footer-line">Achilles Aldridge Orcino</p>
+          <p class="footer-line">Maria Mikaela Andrea Lincod</p>
+        </div>
+
+        <div class="footer-group">
+          <h2 class="footer-heading">Address:</h2>
+          <p class="footer-line">Dr. Sixto Antonio Ave., Caniogan, Pasig City</p>
+        </div>
+      </div>
+
+      <div class="footer-emblem">
+        <img src="assets/icons/website-logo.png" alt="Rooted resistance official logo" />
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Rooted resistance</title>
+  <link rel="icon" type="image/png" href="assets/icons/website-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:wght@600;700;800&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-contact">
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <a href="index.html" class="brand" aria-label="Rooted resistance Home">
+      <img src="assets/icons/website-logo.png" alt="Rooted resistance shield emblem" class="brand-logo" />
+      <span class="brand-name">Rooted resistance</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About us</a>
+      <a href="contact.html" class="nav-link active" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <main class="contact-main">
+    <section class="contact-section">
+      <div class="container">
+        <div class="contact-header-block">
+          <h1 class="display-serif-title">CONTACT US</h1>
+          <p class="contact-intro">
+            Join our advocacy to protect Philippine forests, promote responsible resource stewardship, and restore nature for future generations. Reach out to our team or follow our channels below.
+          </p>
+        </div>
+
+        <div class="dots-divider dots-divider-left" aria-hidden="true">
+          <div class="dot-group">
+            <span class="dot" style="--dot-color:#006838;"></span>
+            <span class="dot" style="--dot-color:#4BAD42;"></span>
+            <span class="dot" style="--dot-color:#76C06F;"></span>
+          </div>
+          <span class="divider-line"></span>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Official Details Card + Social Media Channels (using Icon Folder assets) -->
+          <div class="contact-left">
+            <div class="contact-info-card">
+              <div class="contact-info-top">
+                <img src="assets/icons/website-logo.png" alt="Rooted resistance logo" class="contact-card-logo" />
+                <div>
+                  <h2 class="contact-card-title">Rooted resistance</h2>
+                  <p class="contact-card-sub">Resist Destruction, Restore nature</p>
+                </div>
+              </div>
+
+              <div class="contact-detail-list">
+                <div class="contact-detail-item">
+                  <h3>Phone</h3>
+                  <p><a href="tel:09394133195">09394133195</a></p>
+                </div>
+
+                <div class="contact-detail-item">
+                  <h3>Email</h3>
+                  <p><a href="mailto:Rootedresistancecrew2026@gmail.com">Rootedresistancecrew2026@gmail.com</a></p>
+                </div>
+
+                <div class="contact-detail-item">
+                  <h3>Contact Persons</h3>
+                  <p>Achilles Aldridge Orcino</p>
+                  <p>Maria Mikaela Andrea Lincod</p>
+                </div>
+
+                <div class="contact-detail-item">
+                  <h3>Address</h3>
+                  <p>Dr. Sixto Antonio Ave., Caniogan, Pasig City</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Follow Us Social Bar using Facebook, Instagram, and Twitter icons from Icon/ -->
+            <div class="social-card">
+              <h2 class="social-card-title">Follow Our Advocacy</h2>
+              <p class="social-card-sub">Stay updated on campaigns, reforestation drives, and environmental education.</p>
+              <div class="social-links">
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Rooted resistance on Facebook">
+                  <img src="assets/icons/facebook.png" alt="Facebook" class="social-icon" />
+                  <span>Facebook</span>
+                </a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Rooted resistance on Instagram">
+                  <img src="assets/icons/instagram.png" alt="Instagram" class="social-icon" />
+                  <span>Instagram</span>
+                </a>
+                <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Rooted resistance on X / Twitter">
+                  <img src="assets/icons/twitter.png" alt="Twitter / X" class="social-icon" />
+                  <span>Twitter / X</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Get Involved Message Form -->
+          <div class="contact-form-card">
+            <h2 class="form-title">Get Involved</h2>
+            <p class="form-subtitle">
+              Have a question, community partnership idea, or want to volunteer for tree-planting and awareness initiatives? Send us a message.
+            </p>
+
+            <form id="contactForm" class="advocacy-form" novalidate>
+              <div class="form-field">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" name="fullName" placeholder="Your name" required />
+              </div>
+
+              <div class="form-field">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              </div>
+
+              <div class="form-field">
+                <label for="topic">How would you like to help?</label>
+                <select id="topic" name="topic">
+                  <option value="volunteer">Volunteer &amp; Tree Planting</option>
+                  <option value="awareness">School / Community Awareness Drive</option>
+                  <option value="partnership">Organization Partnership</option>
+                  <option value="inquiry">General Inquiry</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Tell us how we can work together to protect nature..." required></textarea>
+              </div>
+
+              <button type="submit" class="form-submit">
+                <span>SEND MESSAGE</span>
+                <svg class="hero-cta-arrow" viewBox="0 0 36 18" fill="none" aria-hidden="true">
+                  <line x1="1" y1="9" x2="33" y2="9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+                  <polyline points="24,2 33,9 24,16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+
+              <p id="formFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer (identical across all pages) -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-tagline">
+        <p>Resist Destruction,<br />Restore nature</p>
+      </div>
+
+      <div class="footer-contact">
+        <div class="footer-group">
+          <h2 class="footer-heading">Contact Us:</h2>
+          <p class="footer-line"><a href="tel:09394133195">09394133195</a></p>
+          <p class="footer-line">
+            <a href="mailto:Rootedresistancecrew2026@gmail.com">Rootedresistancecrew2026@gmail.com</a>
+          </p>
+        </div>
+
+        <div class="footer-group">
+          <h2 class="footer-heading">Contact Person:</h2>
+          <p class="footer-line">Achilles Aldridge Orcino</p>
+          <p class="footer-line">Maria Mikaela Andrea Lincod</p>
+        </div>
+
+        <div class="footer-group">
+          <h2 class="footer-heading">Address:</h2>
+          <p class="footer-line">Dr. Sixto Antonio Ave., Caniogan, Pasig City</p>
+        </div>
+      </div>
+
+      <div class="footer-emblem">
+        <img src="assets/icons/website-logo.png" alt="Rooted resistance official logo" />
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
