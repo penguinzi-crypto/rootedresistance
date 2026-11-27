@@ -529,6 +529,10 @@ a {
   height: clamp(105px, 13.5vw, 145px);
 }
 
+.vision-strip img {
+  object-position: center 84%;
+}
+
 /* ==========================================================================
    SECTION 3: PURPOSE & RAISING AWARENESS (Reference/4.png)
    ========================================================================== */
@@ -616,6 +620,10 @@ a {
   height: clamp(120px, 15.5vw, 168px);
 }
 
+.mining-strip img {
+  object-position: center 64%;
+}
+
 /* ==========================================================================
    SECTION 5: THE EFFECTS OF DEFORESTATION (Reference/6.png)
    ========================================================================== */
@@ -648,6 +656,10 @@ a {
 
 .deforest-photo-bottom {
   aspect-ratio: 4 / 1.75;
+}
+
+.deforest-photo-bottom img {
+  object-position: center 78%;
 }
 
 /* ==========================================================================
